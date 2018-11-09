@@ -1,3 +1,5 @@
+# Attributes
+
 ## Definition:
 Data can be created anywhere, and used by any code at any time. In OOP, we want to restrict some data so that it can only be acted-upon by the Methods in the same Object. These restricted variables have a special name: Attributes.
 

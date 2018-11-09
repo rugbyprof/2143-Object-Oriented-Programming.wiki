@@ -1,20 +1,19 @@
-A destructor is the polar opposite to the constructor. It is a method that is, automatically if specified, called when an instance/object is about to be destroyed.While being executed it is recovering heap space that was used/allocated during the lifetime of an object. It also closes files and release network resources and resource locks. Destructors can not be overloaded nor can it be inherited. It is used in classes.  
-Source: [ [1] ]  
+## Destructor  
 
-##Destructor  
-![](http://www-numi.fnal.gov/offline_software/srt_public_context/WebDocs/Companion/cxx_crib/constr.gif)  
-Source: [ [6] ]
-###Syntax in different languages:
-In C++, destructors have the same name as the class of which they are associated with, but prefixed with a tilde (~).  
-In Python, the destructor method is named "__del__". 
-In Java, there are no destructors   because java objects are all heap allocated and garbage collected. Instead Java doess support finalizers that are meant to safeguard objects that handle native resources like sockets,window handles, file handles, and etc.  
-Source: [ [2] , [3] ]  
+A destructor is the polar opposite to the constructor. It is a method that is, automatically if specified, called when an instance/object is about to be destroyed.While being executed it is recovering heap space that was used/allocated during the lifetime of an object. It also closes files and release network resources and resource locks. Destructors can not be overloaded nor can it be inherited. It is used in classes.  [ [1] , [6] ]
 
-##Example Code:
 
-###C++:
+### Syntax in different languages:
+In `C++`, destructors have the same name as the class of which they are associated with, but prefixed with a tilde (`~`).  
+In Python, the destructor method is named "`__del__`". 
+In Java, there are no destructors because java objects are all heap allocated and garbage collected. Instead Java doess support finalizers that are meant to safeguard objects that handle native resources like sockets,window handles, file handles, and etc.  [ [2] , [3] ] 
+
+
+## Example Code:
+
+### C++:
 Destructors in c++ have the same name as the class.
-```c++
+```cpp
 #include <iostream>
  
 using namespace std;
@@ -43,8 +42,8 @@ Line::~Line(void)
 ```
 Source: [ [4] ] 
 
-###Python:
-```python
+### Python:
+```py
 class Point:
    def __init( self, x=0, y=0):
       self.x = x
@@ -58,8 +57,10 @@ pt1 = Point()
 #Destructor __del__ is called by "del"
 del pt1
 ```
+
 Source: [ [5] ]  
-##Sources:
+
+## Sources:
 1.https://www.techopedia.com/definition/24284/destructor  
 2.https://docs.python.org/2/reference/datamodel.html#object.__del__  
 3.http://stackoverflow.com/questions/171952/is-there-a-destructor-for-java  

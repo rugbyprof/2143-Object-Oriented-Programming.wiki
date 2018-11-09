@@ -1,4 +1,4 @@
-# Abstract Data Types #
+# Abstract Data Types 
 
 ![ADTPic](http://itdoc.hitachi.co.jp/manuals/3020/3020635100e/FIGURE/ZU030270.GIF)
 
