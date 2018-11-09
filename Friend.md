@@ -48,7 +48,7 @@ In C++, friendship is not inherited. If a base class has a friend function, then
 For example, following program prints error because show() which is a friend of base class A tries to access private data of derived class B.
 
 <script src="https://gist.github.com/rugbyprof/0efab0263f31d652316b2adb65f825de.js"></script>
-
+<code data-gist-id="0efab0263f31d652316b2adb65f825de"></code>
 ___Sources:___
 
 1. https://www.geeksforgeeks.org/friend-class-function-cpp/
