@@ -8,7 +8,7 @@ An overloaded declaration is a declaration that had been declared with the same 
 Function and operator overloading is available in both Python and C++. Some languages, like Java, do not allow overloading, however. Opponents of operator overloading claim that it can make code less readable, as they may look at something like a plus sign and not be sure what exactly the programmer chose to do with his addition method.  
 Source: \[[1](http://www.tutorialspoint.com/cplusplus/cpp_overloading.htm), [2](http://beust.com/weblog/2009/04/12/why-java-doesnt-need-operator-overloading-and-very-few-languages-do-really/)]
 
-##Python
+## Python
 In Python, there are a variety of different operators which can be overloaded. Generally, one can "recode" one of these operators by defining a method with a specific name. These methods are named with two underscores, followed by a keyword, and then two more underscores. For example if someone wanted to add the elements of a tuple or a list together, they could overload the addition operator by defining the class \_\_add\_\_().  
     
     class TupleHandler(tuple):
@@ -39,7 +39,7 @@ The addition method in this code iterates through the tuples and adds each eleme
 
 Sources: \[[3](http://www.python-course.eu/python3_magic_methods.php)\]
 
-##Sources:
+## Sources:
 1. http://www.tutorialspoint.com/cplusplus/cpp_overloading.htm
 2. http://beust.com/weblog/2009/04/12/why-java-doesnt-need-operator-overloading-and-very-few-languages-do-really/
 3. http://www.python-course.eu/python3_magic_methods.php
