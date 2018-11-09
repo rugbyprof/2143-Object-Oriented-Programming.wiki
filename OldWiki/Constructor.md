@@ -1,10 +1,7 @@
 
-## Constructors
-
 A constructor is a method called in class objects. Constructors instantiate the object and initialize anything that is declared within this method. Every class needs a constructor, even if it is a default constructor.
-Constructors can either accept parameters, or not. Parameters are not needed for it to be a constructor, but depending on the program, parameters may be needed. 
+Constructors can either accept parameters, or not. Parameters are not needed for it to be a constructor, but depending on the program, parameters may be needed <sup>[[1]]</sup>. 
 
-Source: [1](http://www.dummies.com/how-to/content/how-to-create-a-constructor-in-python.html)
 
 ```python
 class Class_name(object):
@@ -23,3 +20,5 @@ The above code is a simple class with a constructor that has parameters itemNumb
 Sources:
 
 1. <http://www.dummies.com/how-to/content/how-to-create-a-constructor-in-python.html>
+
+[1]: <http://www.dummies.com/how-to/content/how-to-create-a-constructor-in-python.html>

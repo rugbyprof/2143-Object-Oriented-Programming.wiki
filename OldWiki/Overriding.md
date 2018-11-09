@@ -1,7 +1,7 @@
 Method overriding, in object oriented programming, is a language feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its super-classes or parent classes. The implementation in the subclass overrides the implementation in the super-class by providing a method that has same name, same parameters or signature, and same return type as the method in the parent class.The version of a method that is executed will be determined by the object that is used to invoke it. If an object of a parent class is used to invoke the method, then the version in the parent class will be executed, but if an object of the subclass is used to invoke the method, then the version in the child class will be executed.In object-oriented terms, overriding means to override the functionality of an existing method.
-If a class inherits a method from its super class, then there is a chance to override the method provided that it is not marked final.
-Source: \[[1](https://en.wikipedia.org/wiki/Method_overriding),[2](http://www.tutorialspoint.com//java/java_overriding.htm)]
-##Java   
+If a class inherits a method from its super class, then there is a chance to override the method provided that it is not marked final. <sup>[[1],[2]]</sup>
+
+## Java   
 An Example, class Animal:   
 
     class Animal{
@@ -122,7 +122,10 @@ The following statements will instantiate objects of type TRectangle and TBox, a
     }
 In C++11, similar to Java, a method that is declared final in the super class cannot be overridden; also, a method can be declared override to make the compiler check that it overrides a method in the base class.   
 
-##Sources:   
+## Sources:   
 
 1. https://en.wikipedia.org/wiki/Method_overriding
 2. http://www.tutorialspoint.com//java/java_overriding.htm
+
+[1]: https://en.wikipedia.org/wiki/Method_overriding
+[2]: http://www.tutorialspoint.com//java/java_overriding.htm

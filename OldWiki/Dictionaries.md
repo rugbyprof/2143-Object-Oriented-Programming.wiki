@@ -1,8 +1,3 @@
-Source: https://jeffknupp.com/blog/2015/08/30/python-dictionaries/
-
-# Dictionary
-
-
 **Also know as:** "Associate Array", "Map", "Hash Map", "Unordered Map"
 
 Contains a series of key -> value mappings where the "key" is of any type that is **_hashable_** (meaning it has both a `__eq__()` and a `__hash__()` method). The "value" may be of any type and value types need not be homogeneous (the same type).
@@ -614,3 +609,6 @@ first.update(b=2, c=3)
 print first
 # {'a': 1, 'c': 3, 'b': 2}
 ```
+
+
+<sup>Source: https://jeffknupp.com/blog/2015/08/30/python-dictionaries/</sup>

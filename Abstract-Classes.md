@@ -1,5 +1,3 @@
-# Abstract Classes
-
 ### Definition:
 
 In programming languages, an abstract class is a generic class (or type of object) used as a basis for creating specific objects that conform to its protocol, or the set of operations it supports. Abstract classes are not instantiated directly.

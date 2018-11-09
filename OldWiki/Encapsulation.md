@@ -1,4 +1,3 @@
-# Encapsulation
 While not exactly common in python encapsulation is an important OOP concept. Encapsulation boils down to hiding or limiting access to data or data manipulators in a class. This allows for user accessed data and methods to be separated from the business logic. Keeping the data manipulation private and away from the user allows for changes and additions to be made to the class more easily.    
 
 Wiki definition:

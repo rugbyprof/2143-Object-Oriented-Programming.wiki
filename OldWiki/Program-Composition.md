@@ -1,5 +1,3 @@
-# Composition
-
 The ease by which other people can read and understand a program (often called "readability" in software engineering) is perhaps the most important quality of a program. Readable programs are used and extended by others, sometimes for decades. For this reason, you should assume that programs are written to be read by humans, and only incidentally to be interpreted by computers.
 
 A program is composed well if it is concise, well-named, understandable, and easy to follow. 

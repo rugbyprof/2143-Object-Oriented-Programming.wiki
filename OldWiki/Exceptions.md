@@ -1,13 +1,11 @@
-
 Programs are very fragile. It would be nice if code always returned a valid result, but sometimes a valid result can’t be calculated. It’s not possible to divide by zero, or to access the eighth item in a five-item list, for example.
 
 In the old days, the only way around this was to rigorously check the inputs for every function to make sure they made sense. Typically functions had special return values to indicate an error condition; for example, they could return a negative number to indicate that a positive value couldn’t be calculated. Different numbers might be different errors occurred. Any code that called this function would have to explicitly check for an error condition and act accordingly. A lot of code didn’t bother to do this, and programs simply crashed.
 
 Not so in the object-oriented world! 
 
-There are many different exception classes available and you can easily define more of your own. The one thing they all have in common is that they derive from a built-in class called ```BaseException ```. 
+There are many different exception classes available and you can easily define more of your own. The one thing they all have in common is that they derive from a built-in class called ```BaseException ``` <sup>[[1]]</sup>. 
 
-[Source 1]
 
 ## **Example of Common Exceptions**
 
@@ -256,11 +254,12 @@ TypeError: unsupported operand type(s) for /: 'str' and 'str'
 
 As you can see, the ```finally``` clause is executed in any event. The ```TypeError``` raised by dividing two strings is not handled by the ```except``` clause and therefore re-raised after the ```finally``` clause has been executed.
 
-In real world applications, the ```finally``` clause is useful for releasing external resources (such as files or network connections), regardless of whether the use of the resource was successful.
-
-[Source 2]
+In real world applications, the ```finally``` clause is useful for releasing external resources (such as files or network connections), regardless of whether the use of the resource was successful <sup>[[2]]</sup>.
 
 ## **Sources**
 
 1. Phillips, D. (2010). Python 3 Object Oriented Programing. Birmingham, UK: Packt Publishing Ltd.
 2. https://docs.python.org/2/tutorial/errors.html
+
+[1]: Phillips, D. (2010). Python 3 Object Oriented Programing. Birmingham, UK: Packt Publishing Ltd.
+[2]: https://docs.python.org/2/tutorial/errors.html
