@@ -17,7 +17,7 @@ class class_name {
     type data_member1;
     type data_member2;
 
-    method_constructor(){
+    constructor(){
 
     }
 
@@ -29,7 +29,7 @@ class class_name {
 
     }
     
-} 
+}
 ```
 
 Where `class_name` is a valid identifier for the class. The body of the declaration can contain `data_members` and `methods`, which in a typical pattern means `data_members` hold data accessed and manipulated by `methods`.
