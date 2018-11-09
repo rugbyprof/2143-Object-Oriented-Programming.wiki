@@ -12,37 +12,47 @@ An object is an instantiation of a class. In terms of variables, a class would b
 
 Classes are defined using either keyword class or keyword struct, with the following syntax:
 
+```cpp
+class class_name {
+    type data_member1;
+    type data_member2;
 
-    class class_name {
-      access_specifier_1:
-        member1;
-      access_specifier_2:
-        member2;
-      ...
-    } object_names;
+    method_constructor(){
 
+    }
 
-Where class_name is a valid identifier for the class, object_names is an optional list of names for objects of this class. The body of the declaration can contain members, which can either be data or function declarations, and optionally access specifiers.
+    return_type method1(){
 
-Classes have the same format as plain data structures, except that they can also include functions and have these new things called access specifiers. An access specifier is one of the following three keywords: private, public or protected. These specifiers modify the access rights for the members that follow them:
+    }
 
-  * Private members of a class are accessible only from within other members of the same class (or from their "friends").
+    return_type method2(){
+
+    }
+    
+} 
+```
+
+Where `class_name` is a valid identifier for the class. The body of the declaration can contain `data_members` and `methods`, which in a typical pattern means `data_members` hold data accessed and manipulated by `methods`.
+
+Classes have these things called `access specifiers`. An `access specifier` is one of the following three keywords: `private`, `public` or `protected`. These specifiers modify the access rights for the members that follow them:
+
+  * `private` members of a class are accessible only from within other members of the same class (or from their "friends").
   
-  * Protected members are accessible from other members of the same class (or from their "friends"), but also from 
+  * `protected` members are accessible from other members of the same class (or from their "friends"), but also from 
     members of their derived classes.
   
-  * Finally, public members are accessible from anywhere where the object is visible.*  
+  * `public` members are accessible from anywhere where the object is visible.*  
 
 By default, all members of a class declared with the class keyword have private access for all its members. Therefore, any member that is declared before any other access specifier has private access automatically. For example: 
 
-
-    1 class Rectangle {
-    2     int width, height;
-    3   public:
-    4     void set_values (int,int);
-    5     int area (void);
-    6 } rect;
-
+```cpp
+class Rectangle {
+    int width, height;
+public:
+    void set_values (int,int);
+    int area (void);
+} ;
+```
 
 Declares a class (i.e., a type) called Rectangle and an object (i.e., a variable) of this class, called rect. This class contains four members: two data members of type int (member width and member height) with private access (because private is the default access level) and two member functions with public access: the functions set_values and area, of which for now we have only included their declaration, but not their definition.
 
