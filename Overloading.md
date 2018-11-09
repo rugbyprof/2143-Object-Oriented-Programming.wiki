@@ -10,7 +10,8 @@ Source: \[[1](http://www.tutorialspoint.com/cplusplus/cpp_overloading.htm), [2](
 
 ## Python
 In Python, there are a variety of different operators which can be overloaded. Generally, one can "recode" one of these operators by defining a method with a specific name. These methods are named with two underscores, followed by a keyword, and then two more underscores. For example if someone wanted to add the elements of a tuple or a list together, they could overload the addition operator by defining the class \_\_add\_\_().  
-    
+
+```py
     class TupleHandler(tuple):
         def __init__(self, tupleA):
             self.tupA = tupleA
@@ -28,6 +29,7 @@ In Python, there are a variety of different operators which can be overloaded. G
         	tupC.append(self.tupA[i] + tupleB[i])
         
         return tupC
+```
 
 Notice that we also defined the \_\_init\_\_ class. This is the constructor class which allows us to create custom in-class variables. If we then create a member variable using the above class, we can see how the addition method has changed.
 
