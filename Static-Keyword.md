@@ -83,10 +83,10 @@ int main()
 
 ### Static Classes
 
-In C++, a "static class" does not mean the same thing that it does in other languages. For example, in `C#`:
->A static class is basically the same as a non-static class, but there is one difference: a static class cannot be instantiated. In other words, you cannot use the new keyword to create a variable of the class type <sup>[[3]]</sup>.
+In C++, a "static class" does not mean the same thing that it does in other languages. For example:
+>In `C#`: a static class is basically the same as a non-static class, but there is one difference: a static class cannot be instantiated. In other words, you cannot use the new keyword to create a variable of the class type <sup>[[3]]</sup>.
 
-It is possible to create a static class in C++, but it doesn't serve the same purpose as in other languages. A good example of a well known static class is the javascript `Math` class. You do not have to create an instance of the class to access all of its math functionality (e.g. Math.PI, Math.round, Math.sqrt ... etc) <sup>[[4]]</sup>.
+It is possible to create a static class in C++, but it doesn't serve the same purpose as in other languages. A good example of a well known static class is the javascript `Math` class. You do not have to create an instance of the class to access all of its math functionality (e.g. `Math.PI`, `Math.round`, `Math.sqrt` ... etc) <sup>[[4]]</sup>.
 
 There are no such classes in the C++ standard library, and even though you can technically create a `static` class in C++, there are more acceptable ways to mimic the behavior of what a `static` class is supposed to be (grouping together related names without any form of per-object state).  One way this can be done is by using namespaces: 
 
@@ -110,9 +110,15 @@ namespace Temperature {
         return celsius;
     }
 }
+
+// Usage
+
+double F = Temperature::CelsiusToFahrenheit(18.1);
+double C = Temperature::FahrenheitToCelsius(99.2);
+
 ``` 
 
-Just as an interesting example of a static class, the code below does show the lifespan of a static variable: 
+Just as an interesting example, the code below defines a class, and then declares a static instance. The lifespan of a static variable might not be what you expect: 
 
 ```cpp
 class statEx 
