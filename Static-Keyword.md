@@ -9,7 +9,7 @@ When you use the static keyword in a function (for example), this tells the comp
 
 1. **static**: global variable storage, permanent for the entire run of the program.
 1. **stack**: local variable storage (automatic, continuous memory).
-1. **heap**: dynamic storage (large pool of memory, not allocated in contiguous order)<sup>[ [1] ]</sup>.
+1. **heap**: dynamic storage (large pool of memory, not allocated in contiguous order)<sup>[[2]]</sup>.
 
 <img src="https://cl.ly/f62f58f3303f/stackmemory4.jpg" width="300">
 
