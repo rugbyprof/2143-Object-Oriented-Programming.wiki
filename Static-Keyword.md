@@ -3,13 +3,13 @@ Static keyword has different meanings when used with different types. We can use
 1. **Static Variables** : Variables in a function, Variables in a class.
 2. **Static Members of Class** : Class objects and Functions in a class.
 
-#### Static Variables in Functions
+### Static Variables in Functions
 
 When you use the static keyword in a function (for example), this tells the compiler to allocate the variable in which `static` is being applied in a different part of memory. There are three types of memory that "C" uses when running a program.
 
 1. **static**: global variable storage, permanent for the entire run of the program.
 1. **stack**: local variable storage (automatic, continuous memory).
-1. **heap**: dynamic storage (large pool of memory, not allocated in contiguous order).
+1. **heap**: dynamic storage (large pool of memory, not allocated in contiguous order)<sup>[ [1] ]</sup>.
 
 ![](https://cl.ly/f62f58f3303f/stackmemory4.jpg)
 
@@ -37,7 +37,14 @@ int main()
 } 
 ```
 
+### Static variables in a class
+
+
+
 Source: 
 
 1. https://www.geeksforgeeks.org/static-keyword-cpp/
 2. https://craftofcoding.wordpress.com/2015/12/07/memory-in-c-the-stack-the-heap-and-static/
+
+[1]: https://www.geeksforgeeks.org/static-keyword-cpp/
+[2]: https://craftofcoding.wordpress.com/2015/12/07/memory-in-c-the-stack-the-heap-and-static/
