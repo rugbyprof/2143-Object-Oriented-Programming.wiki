@@ -36,10 +36,34 @@ int main()
     return 0; 
 } 
 ```
+<sup>[Repl.it](https://repl.it/@rugbyprof/Static02Classvars)</sup>
 
 ### Static variables in a class
 
+```cpp
+class myClass 
+{ 
+   public: 
+     static int count;
+      
+     myClass() 
+     { 
+       count++;
+     }; 
+}; 
 
+int myClass::count = 0;
+
+int main() 
+{ 
+  int r = rand() % 100;
+
+  myClass myArray[100];
+
+  cout<<myArray[rand()%100].count;
+
+} 
+```
 
 Source: 
 
