@@ -13,7 +13,7 @@ When you use the static keyword in a function (for example), this tells the comp
 
 ![](https://cl.ly/f62f58f3303f/stackmemory4.jpg)
 
-When the `static` keyword is used, the variable is placed in the `static` portion of memory
+When the `static` keyword is used, the variable is placed in the `static` portion of memory. In the example below, the `count` variable is placed in "static" memory and is only initialized the first time that `countStuff` is called. Every subsequent call continues to increment `count`. 
 
 ```cpp
 void countStuff() 
