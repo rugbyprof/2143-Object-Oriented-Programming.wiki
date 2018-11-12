@@ -57,6 +57,8 @@
 #### [[Operator Overloading]]: 
 > The assignment of more than one function to a particular operator.
 
+#### [[Runtime Polymorphism]]
+
 #### [[Static Keyword]]
 
 #### [[Virtual Functions]]:
