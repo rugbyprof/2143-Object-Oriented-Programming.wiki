@@ -2,6 +2,9 @@ https://www.geeksforgeeks.org/pure-virtual-functions-and-abstract-classes/
 https://www.geeksforgeeks.org/virtual-functions-and-runtime-polymorphism-in-c-set-1-introduction/
 https://www.geeksforgeeks.org/virtual-function-cpp/
 
+[Repl.it Example 1](https://repl.it/@rugbyprof/VirtualFunctionExample1)
+[Repl.it Example 2](https://repl.it/@rugbyprof/VirtualFunctionExample2)
+[Repl.it Example 3](https://repl.it/@rugbyprof/VirtualFunctionExample3)
 
 ```cpp
 class Animal {
