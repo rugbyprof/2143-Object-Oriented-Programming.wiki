@@ -11,7 +11,9 @@ When you use the static keyword in a function (for example), this tells the comp
 1. **stack**: local variable storage (automatic, continuous memory).
 1. **heap**: dynamic storage (large pool of memory, not allocated in contiguous order)<sup>[[2]]</sup>.
 
-<img src="https://cl.ly/f62f58f3303f/stackmemory4.jpg" width="300">
+| Memory Types | 
+|:------------:|
+| <img src="https://cl.ly/f62f58f3303f/stackmemory4.jpg" width="300"> |
 
 When the `static` keyword is used, the variable is placed in the `static` portion of memory. All `static` data is initialized to zero when it is first created (if no other initialization is present). 
 
