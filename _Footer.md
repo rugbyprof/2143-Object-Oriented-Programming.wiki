@@ -1,1 +1,1 @@
-© 2018 Terry Griffin
+<center>© 2018 Terry Griffin</center>
