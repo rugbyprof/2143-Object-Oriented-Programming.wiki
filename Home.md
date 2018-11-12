@@ -1,4 +1,4 @@
-#### [[Attributes]]:
+#### [[Attributes|Classes and Objects]]:
 > The data within an object. This data represents the objects "state" and is typically the subject of an objects methods (meaning the methods can be used to change the values within the attributes thereby changing the "state" of the object).
 
 #### [[Class]]:
