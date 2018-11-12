@@ -13,7 +13,9 @@ When you use the static keyword in a function (for example), this tells the comp
 
 <img src="https://cl.ly/f62f58f3303f/stackmemory4.jpg" width="300">
 
-When the `static` keyword is used, the variable is placed in the `static` portion of memory. All `static` data is initialized to zero when it is first created (if no other initialization is present). In the example below, the `count` variable is placed in "static" memory and is only initialized the first time that `countStuff` is called. Every subsequent call continues to increment `count`. 
+When the `static` keyword is used, the variable is placed in the `static` portion of memory. All `static` data is initialized to zero when it is first created (if no other initialization is present). 
+
+In the example below, the `count` variable is placed in "static" memory and is only initialized the first time that `countStuff` is called. Every subsequent call continues to increment `count`. 
 
 ```cpp
 void countStuff() 
@@ -107,6 +109,41 @@ namespace Temperature {
     }
 }
 ``` 
+
+Just as an interesting example of a static class, the code below does show the lifespan of a static variable: 
+
+```cpp
+class statEx 
+{ 
+    int i; 
+    public: 
+        statEx() 
+        { 
+            i = 0; 
+            cout << "Inside Constructor\n"; 
+        } 
+        ~statEx() 
+        { 
+            cout << "Inside Destructor\n"; 
+        } 
+}; 
+  
+int main() 
+{ 
+    int x = 0; 
+    if (x==0) 
+    { 
+        static statEx obj; 
+    } 
+    cout << "End of main\n"; 
+}
+```
+
+### Static Methods in Classes
+
+Just like the `static` data members or `static` variables inside the class, `static` member functions also do not depend on a class instance. Static member functions can be invoked using the object name and the ‘.’ operator (e.g. `myObj.sqrt(9)`) but it is recommended to invoke the static members using the class name and the scope resolution operator (e.g. `math::sqrt(9)`).
+
+Static member functions are allowed to access only the static data members or other static member functions, they can not access the non-static data members or member functions of the class.
 
 
 
