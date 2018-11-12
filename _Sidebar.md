@@ -1,6 +1,6 @@
 **OOP Topics**
 * [[Home]]
-* [[Objects and Classes]]
+* [[Classes and Objects]]
 * [[Definitions]]
 * [[Singleton]]
 
