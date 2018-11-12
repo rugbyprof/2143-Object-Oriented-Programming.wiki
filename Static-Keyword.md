@@ -138,6 +138,10 @@ int main()
     cout << "End of main\n"; 
 }
 ```
+Output:
+>Inside Constructor
+End of main
+Inside Destructor
 
 ### Static Methods in Classes
 
