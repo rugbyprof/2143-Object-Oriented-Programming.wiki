@@ -1,5 +1,6 @@
-
-
+https://www.geeksforgeeks.org/pure-virtual-functions-and-abstract-classes/
+https://www.geeksforgeeks.org/virtual-functions-and-runtime-polymorphism-in-c-set-1-introduction/
+https://www.geeksforgeeks.org/virtual-function-cpp/
 
 
 ```cpp
@@ -8,7 +9,7 @@ public:
     void /*non-virtual*/ move(void) { 
         std::cout << "This animal moves in some way" << std::endl; 
     }
-    virtual void eat(void) = 0;
+    virtual void eat(void) = 0;  // Must be overridden
 };
 
 // The class "Animal" may possess a definition for eat() if desired.
