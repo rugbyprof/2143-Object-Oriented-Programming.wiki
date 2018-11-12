@@ -139,9 +139,11 @@ int main()
 }
 ```
 Output:
->Inside Constructor
+```
+Inside Constructor
 End of main
 Inside Destructor
+```
 
 ### Static Methods in Classes
 
