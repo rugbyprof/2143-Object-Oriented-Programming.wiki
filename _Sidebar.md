@@ -1,6 +1,5 @@
-**[[General]]**
+**[[Classes and Objects]]**
 * [[Home]]
-* [[Classes and Objects]]
 * [[Definitions]]
 * [[Singleton]]
 
