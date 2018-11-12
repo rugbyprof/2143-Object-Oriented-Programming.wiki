@@ -1,4 +1,4 @@
-**OOP Topics**
+**[[General]]**
 * [[Home]]
 * [[Classes and Objects]]
 * [[Definitions]]
