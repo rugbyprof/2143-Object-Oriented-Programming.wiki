@@ -13,7 +13,7 @@ When you use the static keyword in a function (for example), this tells the comp
 
 ![](https://cl.ly/f62f58f3303f/stackmemory4.jpg)
 
-When the `static` keyword is used, the variable is placed in the `static` portion of memory. In the example below, the `count` variable is placed in "static" memory and is only initialized the first time that `countStuff` is called. Every subsequent call continues to increment `count`. 
+When the `static` keyword is used, the variable is placed in the `static` portion of memory. All `static` data is initialized to zero when it is first created (if no other initialization is present). In the example below, the `count` variable is placed in "static" memory and is only initialized the first time that `countStuff` is called. Every subsequent call continues to increment `count`. 
 
 ```cpp
 void countStuff() 
@@ -36,9 +36,11 @@ int main()
     return 0; 
 } 
 ```
-<sup>[Repl.it](https://repl.it/@rugbyprof/Static02Classvars)</sup>
+<sup>View on [Repl.it](https://repl.it/@rugbyprof/Static01FunctionMember)</sup>
 
 ### Static variables in a class
+
+As we know, static variable are allocated space in the `static` portion of memory. Therefore static class variables persist throughout every instance created, and are shared by each of the objects. There can not be multiple copies of same static variables for different objects (think about why this is true). Also because of this reason static variables can not be initialized using constructors, because each constructor would "reset" the value of the static variable. Don't get confused with a `static` variable in a function getting initialized only once. It's not quite the same ... I'll let you think about why.
 
 ```cpp
 class myClass 
@@ -52,23 +54,68 @@ class myClass
      }; 
 }; 
 
+// Initialize count here because a constructor
+// would continuously reset the count to zero.
 int myClass::count = 0;
 
 int main() 
 { 
   int r = rand() % 100;
+  //or
+  cout<<"Enter how many objects you want to create:";
+  cin>>r;
 
-  myClass myArray[100];
+  myClass *myArray;
 
-  cout<<myArray[rand()%100].count;
+  myArray = new myClass[r];
+
+  // No matter which index we use, they will all print
+  // the same value for count.
+  cout<<myArray[rand()%r].count;
 
 } 
 ```
+<sup>View on [Repl.it](https://repl.it/@rugbyprof/Static02Classvars)</sup>
 
-Source: 
+### Static Classes
 
+In C++, a "static class" does not mean the same thing that it does in other languages. For example, in `C#`:
+>A static class is basically the same as a non-static class, but there is one difference: a static class cannot be instantiated. In other words, you cannot use the new keyword to create a variable of the class type.
+It is possible, but the only purpose The nearest thing is a class with only static methods and members <sup>[[3]]</sup>.
+
+In C++,  a static class is just an ordinary class whose members are all static, so you never actually need to create an instance of such a class in order to use its members. A good example of a well known static class is the javascript `Math` class. You do not have to create an instance of the class to access all of its math functionality (e.g. Math.PI, Math.round, Math.sqrt ... etc) <sup>[[4]]</sup>. There are no such classes in the C++ standard library. However, one way of grouping together related names without any form of per-object state can be done using namespaces. 
+
+```cpp
+namespace Temperature {
+
+    double CelsiusToFahrenheit(double temperatureCelsius){
+
+        // Convert Celsius to Fahrenheit.
+        double fahrenheit = (temperatureCelsius * 9 / 5) + 32;
+
+        return fahrenheit;
+    }
+
+    double FahrenheitToCelsius(double temperatureFahrenheit)
+    {
+
+        // Convert Fahrenheit to Celsius.
+        double celsius = (temperatureFahrenheit - 32) * 5 / 9;
+
+        return celsius;
+    }
+}
+``` 
+
+
+
+#### Source: 
 1. https://www.geeksforgeeks.org/static-keyword-cpp/
 2. https://craftofcoding.wordpress.com/2015/12/07/memory-in-c-the-stack-the-heap-and-static/
+3. https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members
+4. https://www.w3schools.com/js/js_math.asp
 
 [1]: https://www.geeksforgeeks.org/static-keyword-cpp/
 [2]: https://craftofcoding.wordpress.com/2015/12/07/memory-in-c-the-stack-the-heap-and-static/
+[3]: https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members
+[4]: https://www.w3schools.com/js/js_math.asp
