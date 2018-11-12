@@ -1,3 +1,4 @@
+# Classes and Objects
 
 Languages that support `object-oriented programming` typically use inheritance for code reuse and extensibility in the form of either classes or prototypes. Those that use classes support two main concepts:
 
