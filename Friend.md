@@ -1,6 +1,8 @@
-## Friend Classes
+## Friend Classes and Functions
 
-Friend Class A friend class can access private and protected members of other class in which it is declared as friend. It is sometimes useful to allow a particular class to access private members of other class. For example a LinkedList class may be allowed to access private members of Node.
+### Friend Class
+
+A friend class can access private and protected members of other class in which it is declared as friend. It is sometimes useful to allow a particular class to access private members of other class. For example a LinkedList class may be allowed to access private members of Node.
 
 ```cpp
 
@@ -37,11 +39,10 @@ Following are some important points about friend functions and classes:
 
 1. Friends should be used only for limited purpose. too many functions or external classes are declared as *friends* of a class with `protected` or `private` data, it lessens the value of encapsulation of separate classes in object-oriented programming.
 2. *Friendship* is not mutual. If a class A is friend of B, then B doesn’t become friend of A automatically.
-3. *Friendship* is not inherited.
+3. *Friendship* is not inherited (see example below).
 4. The concept of friends is implemented in all OOP languages, Java for one.
 
-
-## Friend and Inheritance
+### Friend and Inheritance
 
 In C++, friendship is not inherited. If a base class has a friend function, then the function doesn’t become a friend of the derived class(es).
 
