@@ -31,9 +31,10 @@ Objects sometimes correspond to things found in the real world. For example, a g
 Person P;   // Now it's an object
 ```
 
+
 Object-oriented programming is more than just `classes` and `objects`. It is a whole programming paradigm based around objects (data structures) that contain data fields and methods which are logically related. Putting un-related data and / or methods together in a class does not fit the paradigm.
 
-Each object is said to be an instance of a particular class (for example, an object with its name field set to "Mary" might be an instance of class Employee). Procedures in object-oriented programming are known as methods; variables are also known as fields, members, attributes, or properties. This leads to the following terms:
+### Terms
 
 * **Class variables** – belong to the class as a whole; there is only one copy of each one (See [[Static Keyword]]).
 * **Instance variables** or attributes – data that belongs to individual objects; every object has its own copy of each one.
