@@ -21,6 +21,8 @@
 - A language mechanism for restricting access to some of the object's components.
 - A language construct that facilitates the bundling of data with the methods (or other functions) operating on that data.
 
+#### [[Friend Class and Functions]]
+
 #### [[Function Overloading]]: 
 > The assignment of more than one behavior to a particular function. The operation performed varies by the types of objects or arguments involved.
 
