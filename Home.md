@@ -1,7 +1,7 @@
 #### [[Attributes|Classes and Objects]]:
 > The data within an object. This data represents the objects "state" and is typically the subject of an objects methods (meaning the methods can be used to change the values within the attributes thereby changing the "state" of the object).
 
-#### [[Class]]:
+#### [[Class|Classes and Objects]]:
 > A user-defined prototype for an object that defines a set of attributes that characterize any object of the class. The attributes are data members (class variables and instance variables) and methods, accessed via dot notation.
 
 #### [[Class Variable]]: 
@@ -10,7 +10,7 @@
 #### [[Constructor]]:
 > It is a special type of subroutine called to create an [[object]]. It prepares the new object for use, often accepting arguments that the constructor uses to set required member variables.
 
-#### [[Data Member]]: 
+#### [[Data Member|Classes and Objects]]: 
 > A class variable or instance variable that holds data associated with a class and its objects.
 
 #### [[Destructor]]:
@@ -33,16 +33,16 @@
 #### [[Inheritance]]: 
 > The transfer of the characteristics of a class to other classes that are derived from it.
 
-#### [[Instance]]: 
+#### [[Instance|Classes and Objects]]: 
 > An individual object of a certain class. An object obj that belongs to a class Circle, for example, is an instance of the class Circle.
 
-#### [[Instance Variable]]: 
+#### [[Instance Variable|Classes and Objects]]: 
 > A variable that is defined inside a method and belongs only to the current instance of a class.
 
-#### [[Instantiation]]: 
+#### [[Instantiation|Classes and Objects]]: 
 > The creation of an instance of a class.
 
-#### [[Method]]: 
+#### [[Method|Classes and Objects]]: 
 > A special kind of function that is defined in a class definition.
 
 #### [[Multiple Inheritance]]:
@@ -51,7 +51,7 @@
 #### [[Mutable]]:
 > An object which can be modified after it is created.
 
-#### [[Object]]: 
+#### [[Object|Classes and Objects]]: 
 > A unique instance of a data structure that's defined by its class. An object comprises both data members (class variables and instance variables) and methods.
 
 #### [[Operator Overloading]]: 
