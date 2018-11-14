@@ -1,7 +1,24 @@
 ### Friend Class
 
-A friend class can access private and protected members of other class in which it is declared as friend. It is sometimes useful to allow a particular class to access private members of other class. For example a LinkedList class may be allowed to access private members of Node.
+The friend declaration appears in a class body and grants a function or another class access to private and protected members of the class where the friend declaration appears. It is sometimes useful to allow a particular class to access private members of other class. 
 
+```cpp
+class Y {
+    int data; // private member
+    // the non-member function operator<< will have access to Y's private members
+    friend std::ostream& operator<<(std::ostream& out, const Y& o);
+    friend char* X::foo(int); // members of other classes can be friends too
+    friend X::X(char), X::~X(); // constructors and destructors can be friends
+};
+// friend declaration does not declare a member function
+// this operator<< still needs to be defined, as a non-member
+std::ostream& operator<<(std::ostream& out, const Y& y)
+{
+    return out << y.data; // can access private member Y::data
+}
+```
+
+Example a LinkedList class may be allowed to access private members of Node:
 ```cpp
 
 class Node { 
@@ -95,3 +112,4 @@ ___Sources:___
 4. http://www.cprogramming.com/tutorial/friends.html
 5. http://www.parashift.com/c++-faq/friends-and-encap.html
 6. https://www.geeksforgeeks.org/g-fact-34/
+7. https://en.cppreference.com/w/cpp/language/friend
