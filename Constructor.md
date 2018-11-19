@@ -13,6 +13,7 @@ A constructor is a member function of a class which initializes objects of a cla
 
 ```cpp
 
+/**
 * Example class with a default constructor.
 */
 class Rectangle{
