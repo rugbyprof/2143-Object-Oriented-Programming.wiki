@@ -38,3 +38,5 @@ A pure virtual function or pure virtual method is a virtual function that is req
 1. https://en.wikipedia.org/wiki/Virtual_function
 
 [1]: https://en.wikipedia.org/wiki/Virtual_function
+
+
