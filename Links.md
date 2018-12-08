@@ -1,0 +1,2 @@
+- https://www.learncpp.com/cpp-tutorial/9-14-overloading-the-assignment-operator/
+- https://www.learncpp.com/cpp-tutorial/915-shallow-vs-deep-copying/
