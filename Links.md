@@ -1,3 +1,4 @@
 - https://www.learncpp.com/cpp-tutorial/9-14-overloading-the-assignment-operator/
 - https://www.learncpp.com/cpp-tutorial/915-shallow-vs-deep-copying/
 - http://www.cs.ust.hk/~dekai/library/ECKEL_Bruce/TICPP-2nd-ed-Vol-one/TICPP-2nd-ed-Vol-one-html/Chapter15.html
+- http://condor.depaul.edu/ntomuro/courses/262/notes/lecture3.html
