@@ -63,6 +63,8 @@
 #### [[Virtual Functions]]:
 >A virtual method is one that the Abstract Base Class (ABC) says must exist in child classes, but doesn't necessarily actually implement. 
 
+<img src="https://images2.imgbox.com/de/a3/nO5BTBNd_o.jpg">
+
 ***
 ## Sources:
 1. https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)
