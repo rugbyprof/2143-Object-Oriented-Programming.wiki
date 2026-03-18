@@ -1,3 +1,5 @@
+![](https://images2.imgbox.com/de/a3/nO5BTBNd_o.jpg)
+
 #### [[Class|Classes and Objects]]:
 > A user-defined prototype for an object that defines a set of attributes that characterize any object of the class. The attributes are data members (class variables and instance variables) and methods, accessed via dot notation.
 
@@ -63,7 +65,7 @@
 #### [[Virtual Functions]]:
 >A virtual method is one that the Abstract Base Class (ABC) says must exist in child classes, but doesn't necessarily actually implement. 
 
-<img src="https://images2.imgbox.com/de/a3/nO5BTBNd_o.jpg">
+
 
 ***
 ## Sources:
